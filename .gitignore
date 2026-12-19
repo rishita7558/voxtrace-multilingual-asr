@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Datasets, archives, and generated outputs
+data/
+outputs/
+*.zip

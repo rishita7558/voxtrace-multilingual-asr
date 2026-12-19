@@ -1,0 +1,14 @@
+groq
+python-dotenv
+pandas
+tqdm
+pyannote.audio
+torch
+torchaudio
+faster-whisper
+noisereduce
+silero-vad
+soundfile
+jiwer
+transformers
+sentencepiece
